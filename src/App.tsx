@@ -182,11 +182,11 @@ export default function App() {
           {/* Contact CTAs */}
           <div className="hidden sm:flex items-center gap-4">
             <a 
-              href="tel:8121868774" 
+              href="tel:8284085067" 
               className="px-4 py-2 rounded-xl border-2 border-brand-orange/30 text-brand-brown hover:bg-brand-orange hover:border-brand-orange hover:text-brand-cream font-display font-medium text-sm transition-all flex items-center gap-1.5"
             >
               <Phone className="w-4 h-4" id="nav-tel-icon" />
-              Call 8121868774
+              Call 82840 85067
             </a>
             <a 
               href="#contact" 
@@ -199,7 +199,7 @@ export default function App() {
           {/* Mobile Hamburguer Toggle */}
           <div className="lg:hidden flex items-center gap-2">
             <a 
-              href="tel:8121868774" 
+              href="tel:8284085067" 
               className="p-2 bg-brand-orange/10 hover:bg-brand-orange/20 text-brand-orange rounded-xl transition-colors sm:hidden"
             >
               <Phone className="w-5 h-5" id="nav-mobile-tel" />
@@ -272,7 +272,7 @@ export default function App() {
 
               <div className="grid grid-cols-2 gap-3">
                 <a 
-                  href="tel:8121868774" 
+                  href="tel:8284085067" 
                   className="py-3 px-4 rounded-xl border border-brand-orange text-center font-display font-bold text-sm text-brand-orange bg-brand-orange/5 hover:bg-brand-orange transition-all hover:text-brand-cream"
                 >
                   Call Now
@@ -344,7 +344,7 @@ export default function App() {
                   Get Directions
                 </a>
                 <a 
-                  href="tel:8121868774" 
+                  href="tel:8284085067" 
                   className="px-6 py-4 bg-transparent hover:bg-brand-orange/5 text-brand-brown text-center font-display font-medium rounded-2xl transition-all flex items-center justify-center gap-2 border border-brand-brown/20 text-sm"
                 >
                   <Phone className="w-4 h-4 text-brand-orange" id="hero-phone-cta" />
@@ -673,7 +673,7 @@ export default function App() {
 
             <div className="flex items-center gap-4 relative z-10 w-full md:w-auto">
               <a 
-                href="tel:8121868774" 
+                href="tel:8284085067" 
                 className="w-full md:w-auto px-6 py-3.5 rounded-xl bg-brand-orange text-center font-display font-bold hover:bg-brand-orange/95 shadow-md shadow-brand-orange/20 transition-all text-sm whitespace-nowrap"
               >
                 Call to Check Combos
@@ -1122,11 +1122,11 @@ export default function App() {
                   🗺️ Google Maps Navigation
                 </a>
                 <a 
-                  href="tel:8121868774"
+                  href="tel:8284085067"
                   className="px-5 py-4 rounded-xl bg-brand-brown text-white font-display font-bold text-center hover:bg-brand-brown/95 transition-colors text-sm flex items-center justify-center gap-2"
                 >
                   <Phone className="w-4 h-4 text-brand-orange animate-bounce" id="tel-location" />
-                  Call 8121868774
+                  Call 82840 85067
                 </a>
               </div>
             </div>
@@ -1175,7 +1175,7 @@ export default function App() {
                     </div>
                     <div>
                       <span className="text-[10px] uppercase font-mono tracking-wider font-bold text-gray-400">Direct Hotline</span>
-                      <p className="font-display font-black text-brand-brown text-base mt-0.5">8121868774</p>
+                      <p className="font-display font-black text-brand-brown text-base mt-0.5">82840 85067</p>
                     </div>
                   </div>
 
@@ -1212,7 +1212,7 @@ export default function App() {
                       <span className="font-display font-extrabold text-lg">Inquiry Sent Successfully!</span>
                     </div>
                     <p className="text-sm leading-relaxed mb-6">
-                      Thank you for contacting Just Parantha! Since our website is informational, we stored your inquiry locally in your browser memory for representation. You can also directly get in touch with us at <a href="tel:8121868774" className="font-bold underline text-brand-orange">8121868774</a>.
+                      Thank you for contacting Just Parantha! Since our website is informational, we stored your inquiry locally in your browser memory for representation. You can also directly get in touch with us at <a href="tel:8284085067" className="font-bold underline text-brand-orange">82840 85067</a>.
                     </p>
 
                     {/* Local state history indicator */}
@@ -1308,7 +1308,7 @@ export default function App() {
             "latitude": "17.4243642",
             "longitude": "78.4354228"
           },
-          "telephone": "8121868774",
+          "telephone": "8284085067",
           "priceRange": "$",
           "servesCuisine": "Punjabi, North Indian, Vegetarian paranthas",
           "openingHoursSpecification": [
@@ -1355,7 +1355,7 @@ export default function App() {
               
               {/* Phone detail */}
               <p className="font-display font-bold text-sm text-brand-orange mt-2">
-                ☎️ Directly Call Us: <span className="text-white hover:underline">8121868774</span>
+                ☎️ Directly Call Us: <span className="text-white hover:underline">82840 85067</span>
               </p>
             </div>
 
@@ -1417,7 +1417,7 @@ export default function App() {
 
       {/* 10. WHATSAPP FLOATING BUTTON */}
       <a 
-        href="https://wa.me/918121868774?text=Hi%20Just%20Parantha,%20I%20saw%20your%20website%20and%20want%20to%20visit%20your%20shop%20nearby%20Banjara%20Hills!" 
+        href="https://wa.me/918284085067?text=Hi%20Just%20Parantha,%20I%20saw%20your%20website%20and%20want%20to%20visit%20your%20shop%20nearby%20Banjara%20Hills!" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-40 bg-green-500 text-white p-3.5 rounded-full shadow-2xl hover:scale-110 active:scale-95 duration-200 cursor-pointer flex items-center justify-center border-2 border-white hover:bg-green-600 group"
@@ -1435,7 +1435,7 @@ export default function App() {
       {/* 11. MOBILE BOTTOM STICKY CALL ACTION bar */}
       <div className="sm:hidden fixed bottom-0 inset-x-0 bg-brand-brown border-t border-brand-orange/30 p-2 z-40 grid grid-cols-2 gap-2 shadow-inner">
         <a 
-          href="tel:8121868774"
+          href="tel:8284085067"
           className="bg-brand-orange text-brand-cream text-center font-display font-extrabold text-xs py-3 rounded-xl uppercase tracking-wider flex items-center justify-center gap-1"
         >
           <Phone className="w-3.5 h-3.5 text-white animate-pulse" id="bottom-bar-tel" />
