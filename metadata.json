@@ -1,0 +1,6 @@
+{
+  "name": "Just Parantha",
+  "description": "Authentic North Indian Dhaba and roadside restaurant in Banjara Hills, Hyderabad. Known for freshly made stuffed paranthas and Comfort food.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
